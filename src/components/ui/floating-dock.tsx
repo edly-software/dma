@@ -65,6 +65,7 @@ const FloatingDockMobile = ({
                   href={item.href}
                   key={item.title}
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-50 dark:bg-neutral-900"
                 >
                   <div className="h-4 w-4">{item.icon}</div>
@@ -162,7 +163,11 @@ function IconContainer({
   const [hovered, setHovered] = useState(false);
 
   return (
-    <a href={href} target={title === "Before&After" ? "_self" : "_blank"}>
+    <a
+      href={href}
+      target={title === "Before&After" ? "_self" : "_blank"}
+      rel={title === "Before&After" ? undefined : "noopener noreferrer"}
+    >
       <motion.div
         ref={ref}
         style={{ width, height }}

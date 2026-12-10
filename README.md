@@ -128,16 +128,16 @@ src/
 bun install
 
 # Start development server
-bun dev                    # Runs on localhost:4321
+bun run dev                # Runs on localhost:4321
 
 # Build for production
-bun build
+bun run build
 
 # Preview production build
-bun preview
+bun run preview
 
 # Astro CLI commands
-bun astro ...
+bun run astro ...
 ```
 
 ## 🎯 Business Goals & Value Proposition

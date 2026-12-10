@@ -22,4 +22,5 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
-bun.lock
+# npm lockfile (project uses bun.lock)
+package-lock.json

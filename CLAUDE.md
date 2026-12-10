@@ -9,20 +9,20 @@ This is **DerMobileAufbereiter (DMA)** - a German mobile car detailing service w
 ## Development Commands
 
 ```bash
-# Install dependencies (uses npm, not bun despite README)
-npm install
+# Install dependencies (uses Bun)
+bun install
 
 # Development server
-npm run dev          # Runs on localhost:4321
+bun run dev          # Runs on localhost:4321
 
 # Production build
-npm run build        # Builds to ./dist/
+bun run build        # Builds to ./dist/
 
 # Preview production build
-npm run preview
+bun run preview
 
 # Astro CLI commands
-npm run astro        # Access Astro CLI
+bun run astro        # Access Astro CLI
 ```
 
 ## Architecture & Tech Stack

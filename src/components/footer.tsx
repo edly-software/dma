@@ -106,7 +106,7 @@ export function Footer() {
 									<a
 										href={href}
 										target="_blank"
-										rel="noreferrer"
+										rel="noopener noreferrer"
 										className="group inline-flex items-center gap-1 text-[#D4D3CD] transition-colors hover:text-white"
 									>
 										<span>{label}</span>
